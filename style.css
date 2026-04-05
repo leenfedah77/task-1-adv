@@ -1,0 +1,32 @@
+.container{
+    display: flex;
+    justify-content: space-around;
+}
+.book1 {
+    width: 100px;
+    height: 150px;
+    background-color: aquamarine;
+    border-radius: 5px;
+}
+.book2{
+    width: 100px;
+    height: 150px;
+    background-color: aquamarine;
+    border-radius: 5px;
+}
+.book3 {
+    width: 100px;
+    height: 150px;
+    background-color: aquamarine;
+    border-radius: 5px;
+}
+
+.search{
+    display: flex;
+    justify-content: center;
+}
+.category-list{
+    display: flex;
+    justify-content: center;
+}
+
